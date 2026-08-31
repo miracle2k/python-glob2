@@ -8,7 +8,7 @@ This is an extended version of Python's builtin glob module
   return those matches alongside the filenames.
 
 - A recursive '**' globbing syntax, akin for example to the ``globstar``
-  option of the bash shell.
+  option of the bash shell. (Natively available in Python 3.5+)
 
 - The ability to replace the filesystem functions used, in order to glob
   on virtual filesystems.
@@ -34,6 +34,9 @@ Matches being returned:
 
 Recursive glob:
 ~~~~~~~~~~~~~~~
+
+.. note:: Recursive globbing with ``**`` is natively available
+          in Python since version 3.5.
 
 ::
 
